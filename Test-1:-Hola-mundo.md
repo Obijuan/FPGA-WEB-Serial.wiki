@@ -8,7 +8,7 @@ Es un ejemplo básico "hola mundo" que permite **encender/apagar el LED 0** de l
 
 * Primero se debe configurar el navegador para permitir acceso al puerto serie: [Sigue estas instruccioneshttps://github.com/Obijuan/FPGA-WEB-Serial/wiki]()  
 
-* Abre este circuito en **Icestudio** y **cárgalo** en la FPGA: [](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/Test-01-button-led-simple/test-01.ice)
+* Abre este circuito en **Icestudio** y **cárgalo** en la FPGA: [test-01.ice](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/Test-01-button-led-simple/test-01.ice)
 
 Este es el circuito que cambia el estado del LED0 cuando se reciben los caracteres '0' ó '1' y que envía hacia el PC también los caracteres '0' y '1' al registrarse un cambio en el pulsador SW1. Está creado con los bloques de la [colección stdio](https://github.com/FPGAwars/Collection-stdio) para entrada/salida hardware
 
