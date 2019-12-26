@@ -14,3 +14,5 @@ Este es el circuito que cambia el estado del LED0 cuando se reciben los caracter
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-1.png)
 
+* **Pincha** en este enlace para acceder al Test-1: [https://obijuan.github.io/FPGA-WEB-Serial/Test-01-button-led-simple/](https://obijuan.github.io/FPGA-WEB-Serial/Test-01-button-led-simple/)
+
