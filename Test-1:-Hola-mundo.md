@@ -24,3 +24,15 @@ Si todo ha ido bien, aparecerá una **página** como la siguiente
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-3.png)
 
+* **Conectar con la placa**
+
+Pinchar en el **botón de conectar** y **seleccionar** en el **puerto serie** donde está conectada la FPGA. En mi ordenador Ubuntu 18.04 me sale una pantalla como esta:
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-4.png)
+
+Hay que **seleccionar** este dispositivoy pulsar en **Connect**
+
+```
+Alhambra_II_v1.0A_-_B05-003 (ttyUSB1)
+```
+
