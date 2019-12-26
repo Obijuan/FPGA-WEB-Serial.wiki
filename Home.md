@@ -6,3 +6,17 @@ En este repositorio se muestran **ejemplos** de conexión con los circuitos en n
 
 ## Configuración del WEB-Serial
 
+Antes de probar los ejempos, hay que **configurar el navegador**, siguiendo estos pasos:
+
+* **Lanzamos el navegador**
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-01.png)
+
+* **Comprobar la versión**
+
+Yo estoy usando **Chromioun 79.0.3945.79**  en **Ubuntu 18.04**. Lo podemos comprobar mirando el menú About Chromium
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-02.png)
+
+
+
