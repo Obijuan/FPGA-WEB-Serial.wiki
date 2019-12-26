@@ -41,4 +41,8 @@ Para que tenga efecte demos lanzar de nuevo el navegador. En la parte inferior d
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-06.png)
 
+En esta **animación** vemos cómo se hace. Apenas se tarda unos segundos:
+
+
+
 
