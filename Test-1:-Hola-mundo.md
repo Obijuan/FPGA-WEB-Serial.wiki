@@ -16,3 +16,9 @@ Este es el circuito que cambia el estado del LED0 cuando se reciben los caracter
 
 * **Pincha** en este enlace para acceder al Test-1: [https://obijuan.github.io/FPGA-WEB-Serial/Test-01-button-led-simple/](https://obijuan.github.io/FPGA-WEB-Serial/Test-01-button-led-simple/)
 
+Si el navegador **no soporta** el acceso al puerto serie, o **no está habilitado**, aparecerá un **mensaje de error** en rojo:
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-2.png)
+
+
+
