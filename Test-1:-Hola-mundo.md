@@ -12,4 +12,5 @@ Es un ejemplo básico "hola mundo" que permite **encender/apagar el LED 0** de l
 
 Este es el circuito que cambia el estado del LED0 cuando se reciben los caracteres '0' ó '1' y que envía hacia el PC también los caracteres '0' y '1' al registrarse un cambio en el pulsador SW1. Está creado con los bloques de la [colección stdio](https://github.com/FPGAwars/Collection-stdio) para **entrada/salida hardware**
 
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-1.png)
 
