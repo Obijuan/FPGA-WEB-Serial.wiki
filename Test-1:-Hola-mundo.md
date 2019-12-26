@@ -60,3 +60,7 @@ Si ahora **apretamos el pulsador SW1** de la Alhambra II, aparecerá un '1' deba
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-8.png)
 
+En este **vídeo de Youtube** se muestra el proceso completo
+
+[![Click to see the youtube video](http://img.youtube.com/vi/xl2i0uXy4vc/0.jpg)](https://www.youtube.com/watch?v=xl2i0uXy4vc)
+
