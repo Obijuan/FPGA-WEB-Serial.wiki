@@ -46,6 +46,13 @@ Si pinchamos sobre el **Botón de Check** se **encenderá** el LED 0. Si lo desm
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-6.png)
 
+* **Apretar el pulsador SW1**
 
+Si ahora **apretamos el pulsador SW1** de la Alhambra II, aparecerá un '1' debajo del Estado del botón
 
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-7.png)
+
+, y al soltarlo veremos '0'
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-8.png)
 
