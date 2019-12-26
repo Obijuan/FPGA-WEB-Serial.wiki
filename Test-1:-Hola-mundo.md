@@ -30,9 +30,16 @@ Pinchar en el **botón de conectar** y **seleccionar** en el **puerto serie** do
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-4.png)
 
-Hay que **seleccionar** este dispositivoy pulsar en **Connect**
+Hay que **seleccionar** este dispositivo y pulsar en **Connect**
 
 ```
 Alhambra_II_v1.0A_-_B05-003 (ttyUSB1)
 ```
+
+** **Encender el LED** pinchando en el Botón de Check
+
+
+
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-5.png)
 
