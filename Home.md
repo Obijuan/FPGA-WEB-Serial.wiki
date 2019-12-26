@@ -18,5 +18,27 @@ Yo estoy usando **Chromioun 79.0.3945.79**  en **Ubuntu 18.04**. Lo podemos comp
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-02.png)
 
+En esta **animación** se muestra. Yo tengo el Chromium configurado en inglés
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-03.gif)
+
+* **Activar la opción Experimental Web Platform features**
+
+A fecha de hoy, el acceso al puerto serie desde el navegador es experimental, por lo que no viene activado de serie (aunque sí que estará en futuras versiones). Para activarlo hay que copiar esta URL en la barra del Chrome:
+
+```
+chrome://flags/#enable-experimental-web-platform-features
+```
+Al hacerlo, nos aparecerá la siguiente:
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-04.png)
+
+En la derecha nos muestra el estado, que si no lo hemos activado anteriormente estará **deshabilitado** por defecto (Disabled). Ahora lo activamos. Vemos que cambia a **enabled**:
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-05.png)
+
+Para que tenga efecte demos lanzar de nuevo el navegador. En la parte inferior derecha aparece un botón que nos permite hacerlo. Se nos carga de nuevo el navegador y comprobamos que la opción está habilitada (enabled). En cualquier momento la podemos deshabilitar
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-06.png)
 
 
