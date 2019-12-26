@@ -24,6 +24,10 @@ Si todo ha ido bien, aparecerá una **página** como la siguiente
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-3.png)
 
+## Accediendo a la placa
+
+Ya está todo listo para probar la **interacción web-placa** a través del **puerto serie**
+
 * **Conectar con la placa**
 
 Pinchar en el **botón de conectar** y **seleccionar** en el **puerto serie** donde está conectada la FPGA. En mi ordenador Ubuntu 18.04 me sale una pantalla como esta:
