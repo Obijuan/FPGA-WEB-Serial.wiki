@@ -36,10 +36,16 @@ Hay que **seleccionar** este dispositivo y pulsar en **Connect**
 Alhambra_II_v1.0A_-_B05-003 (ttyUSB1)
 ```
 
-** **Encender el LED** pinchando en el Botón de Check
-
-
-
+Ya está todo listo. El **LED 0** en la Alhambra II estará **apagado**
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-5.png)
+
+* **Encender el LED** pinchando en el Botón de Check
+
+Si pinchamos sobre el **Botón de Check** se **encenderá** el LED 0. Si lo desmarcamos se apagará
+
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-6.png)
+
+
+
 
