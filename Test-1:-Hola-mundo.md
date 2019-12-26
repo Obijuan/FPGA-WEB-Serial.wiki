@@ -1,0 +1,4 @@
+## Introducción
+
+Es un ejemplo básico "hola mundo" que permite encender el **LED 0** de la placa con un botón de comprobación (checkbutton). Además, se muestra el **estado del pulsador SW1**
+
