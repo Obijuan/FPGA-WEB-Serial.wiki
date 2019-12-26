@@ -8,11 +8,11 @@ En este repositorio se muestran **ejemplos** de conexión con los circuitos en n
 
 Antes de probar los ejempos, hay que **configurar el navegador**, siguiendo estos pasos:
 
-* **Lanzamos el navegador**
+### Lanzamos el navegador
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-01.png)
 
-* **Comprobar la versión**
+### Comprobar la versión
 
 Yo estoy usando **Chromioun 79.0.3945.79**  en **Ubuntu 18.04**. Lo podemos comprobar mirando el menú About Chromium
 
@@ -22,7 +22,7 @@ En esta **animación** se muestra. Yo tengo el Chromium configurado en inglés
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Configuration/Chromium-03.gif)
 
-* **Activar la opción Experimental Web Platform features**
+### Activar la opción Experimental Web Platform features
 
 A fecha de hoy, el acceso al puerto serie desde el navegador es experimental, por lo que no viene activado de serie (aunque sí que estará en futuras versiones). Para activarlo hay que copiar esta URL en la barra del Chrome:
 
@@ -43,6 +43,9 @@ Para que tenga efecte demos lanzar de nuevo el navegador. En la parte inferior d
 
 En esta **animación** vemos cómo se hace. Apenas se tarda unos segundos:
 
+![](https://github.com/Obijuan/FPGA-WEB-Serial/blob/master/wiki/Configuration/Chromium-07.gif)
 
+### Probar los ejemplos
 
+¡¡Ya tienes el navegador listo!!. El siguiente paso es probar los ejemplos. Accede su documentacion en la wiki
 
