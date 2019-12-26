@@ -20,5 +20,7 @@ Si el navegador **no soporta** el acceso al puerto serie, o **no está habilitad
 
 ![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-2.png)
 
+Si todo ha ido bien, aparecerá una **página** como la siguiente
 
+![](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/wiki/Test-1/Test-01-3.png)
 
