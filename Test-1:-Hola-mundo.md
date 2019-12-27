@@ -6,7 +6,7 @@ Es un ejemplo básico "hola mundo" que permite **encender/apagar el LED 0** de l
 
 ## Puesta en marcha
 
-* Primero se debe configurar el navegador para permitir acceso al puerto serie: [Sigue estas instruccioneshttps://github.com/Obijuan/FPGA-WEB-Serial/wiki]()  
+* Primero se debe configurar el navegador para permitir acceso al puerto serie: [Sigue estas instrucciones](https://github.com/Obijuan/FPGA-WEB-Serial/wiki) 
 
 * Abre este **circuito** en **Icestudio** y **cárgalo** en la FPGA: [test-01.ice](https://github.com/Obijuan/FPGA-WEB-Serial/raw/master/Test-01-button-led-simple/test-01.ice)
 
